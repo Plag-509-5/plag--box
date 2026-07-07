@@ -1,0 +1,6 @@
+{
+  "name": "Plagbox",
+  "description": "Service d'hébergement de médias et fichiers jusqu'à 100 Mo, inspiré de Catbox, avec une API publique.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
